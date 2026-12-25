@@ -31,9 +31,44 @@ Science graduation project.
   supply your own compatible Firebase configuration for builds
   that require it.
 
-## Setup
+## Setup and Android Builds
 
-Detailed setup instructions and screenshots are being prepared.
+The working demonstration uses an installed Android APK.
+
+### Requirements
+
+- Node.js and npm compatible with Expo SDK 54
+- An Expo account and EAS CLI
+- A configured PHP/MySQL backend reachable from the phone
+- Your own Firebase configuration where required by app.json
+
+### Configuration
+
+1. Install dependencies with `npm ci`.
+2. Set NGROK_BASE in apiConfig.js to your backend address.
+3. Check that API_BASE points to the correct PHP backend directory.
+4. Configure your own Expo/EAS project instead of using the
+   original projectId in app.json.
+5. Supply your own compatible google-services.json.
+
+### Android preview build
+
+After completing configuration and signing in to EAS, run:
+
+```bash
+eas build --platform android --profile preview
+```
+
+Install the resulting APK on an Android device.
+
+The APK does not require an Expo development server, but it
+still needs access to the PHP backend.
+
+### Verification status
+
+The original application has been demonstrated successfully.
+A fresh installation and build from this portfolio copy have
+not yet been verified.
 
 ## Author
 
