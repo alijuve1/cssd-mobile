@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "cssd-mobile-app",
+    "slug": "cssd-mobile-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+
+    "plugins": [
+      "expo-notifications"
+    ],
+
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.alialsubaie.cssdmobileapp"
+    },
+
+    "android": {
+      "package": "com.alialsubaie.cssdmobileapp",
+      "googleServicesFile": "./google-services.json",
+
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+
+      "edgeToEdgeEnabled": true
+    },
+
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+
+    "extra": {
+      "eas": {
+        "projectId": "50db6ece-2761-4d3e-8d82-cf01be6737f1"
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+# CSSD Tracking — Mobile App
+
+A React Native and Expo mobile prototype for tracking medical
+instrument requests between CSSD, hospital departments, and
+primary healthcare centres.
+
+## Features
+
+- User login
+- Instrument request creation
+- Request status and details
+- Notifications
+
+## Technologies
+
+React Native, JavaScript, and Expo, connected to a PHP/MySQL backend.
+
+## Project status
+
+Personal academic prototype demonstrated with a local development
+backend. Not deployed for clinical use.
+
+Selected components were submitted as an individual Computer
+Science graduation project.
+
+## Configuration
+
+- Set NGROK_BASE in apiConfig.js to your backend address.
+- The PHP backend and MySQL database must be configured separately.
+- app.json references google-services.json. This file is excluded;
+  supply your own compatible Firebase configuration for builds
+  that require it.
+
+## Setup
+
+Detailed setup instructions and screenshots are being prepared.
+
+## Author
+
+Ali Alsubaie
